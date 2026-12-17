@@ -54,6 +54,10 @@ Para las skills de AyanoStack, usa el perfil `github`. <!-- o `bitbucket-jira` -
 <!-- El perfil es personal: vive en `.ayanostack/` dentro de cada repo, ignorado por el gitignore global, y nunca se comitea. Créalo con `shippable` en modo `survey`. -->
 - Ship bar: `.ayanostack/ship-bar.md`
 
+## Reglas de código (`pristine`)
+<!-- El perfil es personal: vive en `.ayanostack/` dentro de cada repo, ignorado por el gitignore global, y nunca se comitea ni se agrega al lint del repo. Créalo con `pristine` en modo `survey`. Los runners usan el modelo de `swarm workers`. -->
+- Pristine profile: `.ayanostack/pristine/`
+
 ## Modelos por rol (`interrogate` / `swarm`)
 <!-- Solo modelos disponibles. `inherit` usa el modelo del chat. -->
 - `interrogate reviewers`: `<modelo A> high, <modelo B> high` <!-- Incluye al menos un modelo de otra familia que el que escribe el código: el consejo de `interrogate` es ciego y los jueces favorecen código parecido al suyo. -->

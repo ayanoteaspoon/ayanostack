@@ -69,6 +69,7 @@ Preserve unrelated instructions. Never write tokens, credentials, or local machi
 Run only for skills new since the stamp, or whose setup is missing:
 
 - **[shippable](../shippable/SKILL.md):** each repo in scope needs a personal ship-bar profile at `.ayanostack/ship-bar.md`. Make sure the user's global gitignore (`git config --global core.excludesFile`) lists `.ayanostack/`, adding it there if missing, and confirm with [personal-path.sh](scripts/personal-path.sh). With no profile, offer `shippable` in `survey` mode; it runs long and reads the history, so ask first.
+- **[pristine](../pristine/SKILL.md):** each repo in scope needs a personal rule profile at `.ayanostack/pristine/`, under the same global gitignore entry. With no profile, offer `pristine` in `survey` mode; the user chooses the rules, so ask first. It installs nothing in the repo: a repo without lint tooling borrows it from a sibling checkout.
 - **[aita](../aita/SKILL.md) and [triage](../triage/SKILL.md):** the ticket sources in step 5.
 - Any other new skill: check its `SKILL.md` for what it reads from `AGENTS.md` and fill only that, in the personal settings file.
 
